@@ -1,0 +1,219 @@
+{
+  "type": "split",
+  "samples": 714,
+  "condition": "sex <= 0.5",
+  "impurity": 0.4824,
+  "left_child (True)": {
+    "type": "split",
+    "samples": 261,
+    "condition": "pclass <= 2.5",
+    "impurity": 0.3702,
+    "left_child (True)": {
+      "type": "split",
+      "samples": 159,
+      "condition": "age <= 2.5",
+      "impurity": 0.1068,
+      "left_child (True)": {
+        "type": "split",
+        "samples": 2,
+        "condition": "pclass <= 1.5",
+        "impurity": 0.5,
+        "left_child (True)": {
+          "type": "leaf",
+          "samples": 1,
+          "value": [
+            1,
+            0
+          ],
+          "class": 0
+        },
+        "right_child (False)": {
+          "type": "leaf",
+          "samples": 1,
+          "value": [
+            0,
+            1
+          ],
+          "class": 1
+        }
+      },
+      "right_child (False)": {
+        "type": "split",
+        "samples": 157,
+        "condition": "fare <= 28.8562",
+        "impurity": 0.0967,
+        "left_child (True)": {
+          "type": "leaf",
+          "samples": 68,
+          "value": [
+            0,
+            0
+          ],
+          "class": 1
+        },
+        "right_child (False)": {
+          "type": "leaf",
+          "samples": 89,
+          "value": [
+            0,
+            0
+          ],
+          "class": 1
+        }
+      }
+    },
+    "right_child (False)": {
+      "type": "split",
+      "samples": 102,
+      "condition": "fare <= 20.8",
+      "impurity": 0.4969,
+      "left_child (True)": {
+        "type": "split",
+        "samples": 79,
+        "condition": "age <= 16.5",
+        "impurity": 0.4935,
+        "left_child (True)": {
+          "type": "leaf",
+          "samples": 20,
+          "value": [
+            0,
+            0
+          ],
+          "class": 1
+        },
+        "right_child (False)": {
+          "type": "leaf",
+          "samples": 59,
+          "value": [
+            0,
+            0
+          ],
+          "class": 0
+        }
+      },
+      "right_child (False)": {
+        "type": "split",
+        "samples": 23,
+        "condition": "age <= 5.5",
+        "impurity": 0.2268,
+        "left_child (True)": {
+          "type": "leaf",
+          "samples": 5,
+          "value": [
+            0,
+            0
+          ],
+          "class": 0
+        },
+        "right_child (False)": {
+          "type": "leaf",
+          "samples": 18,
+          "value": [
+            0,
+            0
+          ],
+          "class": 0
+        }
+      }
+    }
+  },
+  "right_child (False)": {
+    "type": "split",
+    "samples": 453,
+    "condition": "age <= 6.5",
+    "impurity": 0.3263,
+    "left_child (True)": {
+      "type": "split",
+      "samples": 24,
+      "condition": "pclass <= 2.5",
+      "impurity": 0.4444,
+      "left_child (True)": {
+        "type": "leaf",
+        "samples": 10,
+        "value": [
+          0,
+          1
+        ],
+        "class": 1
+      },
+      "right_child (False)": {
+        "type": "split",
+        "samples": 14,
+        "condition": "fare <= 20.825",
+        "impurity": 0.4898,
+        "left_child (True)": {
+          "type": "leaf",
+          "samples": 5,
+          "value": [
+            0,
+            1
+          ],
+          "class": 1
+        },
+        "right_child (False)": {
+          "type": "leaf",
+          "samples": 9,
+          "value": [
+            0,
+            0
+          ],
+          "class": 0
+        }
+      }
+    },
+    "right_child (False)": {
+      "type": "split",
+      "samples": 429,
+      "condition": "pclass <= 1.5",
+      "impurity": 0.2945,
+      "left_child (True)": {
+        "type": "split",
+        "samples": 99,
+        "condition": "age <= 53.0",
+        "impurity": 0.473,
+        "left_child (True)": {
+          "type": "leaf",
+          "samples": 77,
+          "value": [
+            0,
+            0
+          ],
+          "class": 0
+        },
+        "right_child (False)": {
+          "type": "leaf",
+          "samples": 22,
+          "value": [
+            0,
+            0
+          ],
+          "class": 0
+        }
+      },
+      "right_child (False)": {
+        "type": "split",
+        "samples": 330,
+        "condition": "age <= 13.0",
+        "impurity": 0.2084,
+        "left_child (True)": {
+          "type": "leaf",
+          "samples": 12,
+          "value": [
+            0,
+            0
+          ],
+          "class": 0
+        },
+        "right_child (False)": {
+          "type": "leaf",
+          "samples": 318,
+          "value": [
+            0,
+            0
+          ],
+          "class": 0
+        }
+      }
+    }
+  }
+}
